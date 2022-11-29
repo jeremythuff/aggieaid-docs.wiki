@@ -1,5 +1,5 @@
 # AggieAid User Documentation
-This is the documentation for [AggieAid](http://www.aggieaid.com).  Each page will provide a brief description of a particular task.
+This is the documentation for [AggieAid](http://www.aggieaid.com).  Each section will provide a brief description of a particular task.
 
 ## Signing up to use AggieAid
 1. On the [AggieAid](http://www.aggieaid.com) home page, click on the Sign Up button or click [here](http://www.aggieaid.com/register).
