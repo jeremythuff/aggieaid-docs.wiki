@@ -28,3 +28,14 @@ This is the documentation for [AggieAid](http://www.aggieaid.com).  Each section
 6. Use the Transportation Provided button to let volunteers know that someone will be available to take them to and from the event.
 7. Click on the Detailed button and give your event a full description.
 8. Once everything looks right in the Preview pane, click on the Create Event button.
+
+## Volunteering for an event
+1. Search for an event using the "Finding an event" section above.
+2. Once an event or list of events is found, you can click on the Volunteer button of the event you choose.
+3. Select one of the 3 following options:  
+     a. I can provide transportation - You are willing to give other volunteers a ride to and from the event.  
+     b. I need transportation - You need someone to give you a ride to and from the event.  
+     c. I have my own transportation - You have a vehicle but aren't able to give others a ride.  
+4. Click the Confirm button.
+5. Additionally, you can click on the More Info button for any event to read more about it.  That page has a Volunteer button as well.
+6. If you decide you aren't able to volunteer for any reason, just find the event and click the Un-Volunteer button.
