@@ -1,3 +1,6 @@
+![AggieAid-ERD](https://user-images.githubusercontent.com/111070071/205167718-be5e92b1-030d-4a6d-9814-96c8755abaa2.png)
+
+
 ![TAMU - AggieAid 3 Tier Diagram - Software design document (1)](https://user-images.githubusercontent.com/111070071/205167107-17a2d68b-e7ca-4e8f-bc01-4f162728eb0d.png)  
 
 
